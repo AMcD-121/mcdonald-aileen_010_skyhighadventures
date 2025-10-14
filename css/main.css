@@ -1,0 +1,11 @@
+#hero {
+    background-image: url(../imgs/hero_image.jpg);
+    background-size: cover;
+    min-height: 60vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+#hero .container {
+    height: 60vh;
+}
